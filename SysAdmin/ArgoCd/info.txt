@@ -1,0 +1,1 @@
+Script développer pour l'installation d'argo cd sous une architecture ARM dans un cluster k3s dans le cadre du projet Ft_Transcendance du tronc commun de l'ecole 42
